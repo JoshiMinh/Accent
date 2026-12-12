@@ -1,11 +1,11 @@
 ---
 name: android-code-quality
-description: Best practices for clean architecture, Kotlin idioms, Hilt dependency injection, Room database transactions, and robust error handling in WallBase.
+description: Best practices for clean architecture, Kotlin idioms, Hilt dependency injection, Room database transactions, and robust error handling in Accent.
 ---
 
 # Android Code Quality & Architecture Specialist
 
-This skill outlines code quality, architectural standards, and maintainability rules for WallBase.
+This skill outlines code quality, architectural standards, and maintainability rules for Accent.
 
 ## 1. Clean Architecture & Unidirectional Data Flow (UDF)
 
@@ -26,7 +26,7 @@ This skill outlines code quality, architectural standards, and maintainability r
 - Use constructor injection `@Inject constructor(...)` for repositories, managers, and viewmodels.
 - Group external dependencies into appropriate Hilt modules:
   - `NetworkModule`: Moshi, OkHttpClient, Retrofit APIs, Scraper clients (`@Singleton`).
-  - `DatabaseModule`: `WallBaseDatabase`, `WallpaperDao`, `AlbumDao`, `SourceDao`, `RotationScheduleDao`.
+  - `DatabaseModule`: `AccentDatabase`, `WallpaperDao`, `AlbumDao`, `SourceDao`, `RotationScheduleDao`.
 - Avoid service locators or static singletons.
 
 ## 3. Room Database & Persistence

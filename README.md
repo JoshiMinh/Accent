@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="icon.png" alt="WallBase Icon" width="96"/>
+  <img src="icon.png" alt="Accent Icon" width="96"/>
 
-  # WallBase
+  # Accent
 
   **Elevate your Android aesthetic.**
 
@@ -14,7 +14,7 @@
   [![Platform](https://img.shields.io/badge/Platform-Android_8.0+_(API_26+)-3DDC84.svg?logo=android)](https://www.android.com)
   [![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF.svg?logo=kotlin)](https://kotlinlang.org)
   [![Jetpack Compose](https://img.shields.io/badge/Compose-Material_3-4285F4.svg?logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
-  [![Version](https://img.shields.io/badge/Version-7.1-pink.svg)](https://github.com/joshiminh/WallBase/releases)
+  [![Version](https://img.shields.io/badge/Version-7.1-pink.svg)](https://github.com/joshiminh/Accent/releases)
 </div>
 
 ---
@@ -24,9 +24,8 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="33%"><b>Library & Collections</b></td>
-      <td align="center" width="33%"><b>Source Discovery</b></td>
-      <td align="center" width="33%"><b>Settings & Theming</b></td>
+      <td align="center" width="50%"><b>Library & Collections</b></td>
+      <td align="center" width="50%"><b>Source Discovery</b></td>
     </tr>
     <tr>
       <td align="center">
@@ -34,9 +33,6 @@
       </td>
       <td align="center">
         <img src="images/screenshots/sources_preview.png" alt="Sources Preview" width="100%"/>
-      </td>
-      <td align="center">
-        <img src="images/screenshots/settings_preview.png" alt="Settings Preview" width="100%"/>
       </td>
     </tr>
   </table>
@@ -57,7 +53,7 @@
 
 ## Tech Stack & Architecture
 
-WallBase is engineered following modern Android development practices and Clean Architecture principles:
+Accent is engineered following modern Android development practices and Clean Architecture principles:
 
 - **UI Framework**: 100% Jetpack Compose with Material 3 (Material You)
 - **Architecture**: MVVM with Unidirectional Data Flow (UDF) and StateFlow
@@ -98,7 +94,7 @@ WallBase is engineered following modern Android development practices and Clean 
 
 3. **Launch the application:**
    ```bash
-   adb shell am start -n com.joshiminh.wallbase/.MainActivity
+   adb shell am start -n com.stackbase.accent/.MainActivity
    ```
 
 ### Running via Android Studio
@@ -110,7 +106,7 @@ WallBase is engineered following modern Android development practices and Clean 
 
 ### Configuration (Optional)
 
-WallBase works **out-of-the-box without any extra configuration**. All sources work with public endpoints by default, and optional API keys (such as Wallhaven) can be configured directly inside the app's settings.
+Accent works **out-of-the-box without any extra configuration**. All sources work with public endpoints by default, and optional API keys (such as Wallhaven) can be configured directly inside the app's settings.
 
 ---
 
@@ -129,3 +125,7 @@ Contributions, bug reports, and feature suggestions are welcome. Please feel fre
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Name history
+
+On 2026-12-12, WallBase was renamed to Accent. Git history remains unchanged.

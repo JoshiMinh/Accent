@@ -32,11 +32,11 @@ jobs:
         KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
       run: |
         test -n "$KEYSTORE_BASE64" && test -n "$KEYSTORE_PASSWORD" && test -n "$KEY_ALIAS" && test -n "$KEY_PASSWORD" || { echo "Release signing secrets are missing" >&2; exit 1; }
-        echo "$KEYSTORE_BASE64" | base64 --decode > wallbase-release.jks
+        echo "$KEYSTORE_BASE64" | base64 --decode > accent-release.jks
 
     - name: Build Debug and Release APKs
       env:
-        KEYSTORE_PATH: wallbase-release.jks
+        KEYSTORE_PATH: accent-release.jks
         KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
         KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
@@ -61,21 +61,21 @@ jobs:
       run: |
         VERSION=${{ steps.release_info.outputs.version }}
         mv app/build/outputs/apk/release/app-release.apk \
-           app/build/outputs/apk/release/WallBase-v${VERSION}.apk
+           app/build/outputs/apk/release/Accent-v${VERSION}.apk
         mv app/build/outputs/apk/debug/app-debug.apk \
-           app/build/outputs/apk/debug/WallBase-v${VERSION}-debug.apk
+           app/build/outputs/apk/debug/Accent-v${VERSION}-debug.apk
 
     - name: Upload Debug APK
       uses: actions/upload-artifact@v4
       with:
         name: app-debug
-        path: app/build/outputs/apk/debug/WallBase-*.apk
+        path: app/build/outputs/apk/debug/Accent-*.apk
 
     - name: Upload Release APK
       uses: actions/upload-artifact@v4
       with:
         name: app-release
-        path: app/build/outputs/apk/release/WallBase-*.apk
+        path: app/build/outputs/apk/release/Accent-*.apk
 
     - name: Create Release
       uses: softprops/action-gh-release@v2
@@ -83,7 +83,7 @@ jobs:
         tag_name: ${{ steps.release_info.outputs.tag_name }}
         name: ${{ steps.release_info.outputs.release_name }}
         files: |
-          app/build/outputs/apk/release/WallBase-*.apk
+          app/build/outputs/apk/release/Accent-*.apk
         draft: false
         prerelease: false
         previous_tag: v7.2

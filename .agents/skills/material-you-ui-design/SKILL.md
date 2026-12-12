@@ -1,15 +1,15 @@
 ---
 name: material-you-ui-design
-description: Guidelines and best practices for Material You (Material 3) UI design, Jetpack Compose layouts, theming tokens, and component styling tailored for WallBase.
+description: Guidelines and best practices for Material You (Material 3) UI design, Jetpack Compose layouts, theming tokens, and component styling tailored for Accent.
 ---
 
 # Material You & Material 3 UI Design Specialist
 
-This skill defines the Material 3 design system, tokens, and UI guidelines for the WallBase Android application.
+This skill defines the Material 3 design system, tokens, and UI guidelines for the Accent Android application.
 
-## 1. WallBase Brand & Theming Principles
+## 1. Accent Brand & Theming Principles
 
-- **Fixed Brand Identity**: WallBase uses a fixed pink brand identity (`AccentPink = Color(0xFFE91E63)`). Do not add arbitrary raw color literals or unvetted accent colors across UI screens.
+- **Fixed Brand Identity**: Accent uses a fixed pink brand identity (`AccentPink = Color(0xFFE91E63)`). Do not add arbitrary raw color literals or unvetted accent colors across UI screens.
 - **Semantic Theme Tokens**: Always reference `MaterialTheme.colorScheme.*` and `MaterialTheme.typography.*`.
   - Use `primary`, `primaryContainer`, `surface`, `surfaceVariant`, `outline`, `onSurface`, `onPrimary`, etc.
   - Avoid hardcoded `Color(...)` in composables.

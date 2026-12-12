@@ -1,8 +1,8 @@
 {
-    "name": "WallBase Official Extensions Repository",
+    "name": "Accent Official Extensions Repository",
     "author": "JoshiMinh",
-    "website": "https://github.com/JoshiMinh/WallBase",
-    "description": "Official community declarative scraper extensions and source definitions for WallBase.",
+    "website": "https://github.com/JoshiMinh/Accent",
+    "description": "Official community declarative scraper extensions and source definitions for Accent.",
     "version": 1,
     "sources": [
         {
@@ -12,8 +12,8 @@
             "versionCode": 5,
             "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=alphacoders.com",
             "description": "Ultra HD anime, gaming, sci-fi, movies, and pop-culture wallpapers",
-            "author": "WallBase Community",
-            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/alphacoders.json",
+            "author": "Accent Community",
+            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/alphacoders.json",
             "isNsfw": false
         },
         {
@@ -23,8 +23,8 @@
             "versionCode": 4,
             "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=pexels.com",
             "description": "Free high-quality 4K stock photos and aesthetic phone wallpapers",
-            "author": "WallBase Community",
-            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/pexels.json",
+            "author": "Accent Community",
+            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/pexels.json",
             "isNsfw": false
         },
         {
@@ -34,8 +34,8 @@
             "versionCode": 4,
             "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=pinterest.com",
             "description": "Curated Ultra HD aesthetic wallpaper collections from Pinterest",
-            "author": "WallBase Community",
-            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/pinterest.json",
+            "author": "Accent Community",
+            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/pinterest.json",
             "isNsfw": false
         },
         {
@@ -45,8 +45,8 @@
             "versionCode": 4,
             "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=pixiv.net",
             "description": "Japanese illustration community, daily rankings, and anime art",
-            "author": "WallBase Community",
-            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/pixiv.json",
+            "author": "Accent Community",
+            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/pixiv.json",
             "isNsfw": false
         },
         {
@@ -56,8 +56,8 @@
             "versionCode": 4,
             "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=reddit.com",
             "description": "Community wallpapers from popular Reddit wallpaper communities",
-            "author": "WallBase Community",
-            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/reddit.json",
+            "author": "Accent Community",
+            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/reddit.json",
             "isNsfw": false
         },
         {
@@ -67,8 +67,8 @@
             "versionCode": 3,
             "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=safebooru.org",
             "description": "Clean anime wallpaper & illustration tags repository",
-            "author": "WallBase Community",
-            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/safebooru.json",
+            "author": "Accent Community",
+            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/safebooru.json",
             "isNsfw": false
         },
         {
@@ -78,8 +78,8 @@
             "versionCode": 4,
             "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=unsplash.com",
             "description": "High-resolution photography and curated aesthetic wallpapers",
-            "author": "WallBase Community",
-            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/unsplash.json",
+            "author": "Accent Community",
+            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/unsplash.json",
             "isNsfw": false
         },
         {
@@ -89,8 +89,8 @@
             "versionCode": 3,
             "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=wallhaven.cc",
             "description": "High quality community wallpapers and anime artwork from Wallhaven",
-            "author": "WallBase Community",
-            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/wallhaven.json",
+            "author": "Accent Community",
+            "manifestUrl": "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/wallhaven.json",
             "isNsfw": false
         }
     ]

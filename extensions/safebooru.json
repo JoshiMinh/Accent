@@ -1,5 +1,5 @@
 {
-  "$schema": "https://wallbase.app/schemas/source-v1.json",
+  "$schema": "https://joshiminh.github.io/Accent/schemas/source-v1.json",
   "id": "safebooru",
   "name": "Safebooru",
   "version": "1.1.1",
@@ -7,7 +7,7 @@
   "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=safebooru.org",
   "baseUrl": "https://safebooru.org",
   "description": "Clean anime wallpaper & illustration tags repository",
-  "author": "WallBase Community",
+  "author": "Accent Community",
   "isNsfw": false,
   "feeds": [
     {

@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "WallBase"
+rootProject.name = "Accent"
 include(":app")

@@ -1,12 +1,12 @@
-# WallBase — AI Agent Engineering Guide
+# Accent — AI Agent Engineering Guide
 
-Welcome to **WallBase**! This document is the primary technical manual and rulebook for AI agents working in this repository. All changes, refactorings, and feature implementations MUST adhere to the architecture, design tokens, and standards defined here.
+Welcome to **Accent**! This document is the primary technical manual and rulebook for AI agents working in this repository. All changes, refactorings, and feature implementations MUST adhere to the architecture, design tokens, and standards defined here.
 
 ---
 
 ## 1. Project Overview & Tech Stack
 
-WallBase is a high-performance, modern Android wallpaper management and discovery application.
+Accent is a high-performance, modern Android wallpaper management and discovery application.
 
 - **Language & Runtime**: Kotlin 2.0+ (JVM 21)
 - **UI Framework**: 100% Jetpack Compose with Material 3 (Material You)
@@ -23,7 +23,7 @@ WallBase is a high-performance, modern Android wallpaper management and discover
 ## 2. Directory Structure & Key Components
 
 ```
-WallBase/
+Accent/
 ├── .agents/                      # AI Agent configuration, rules, and skills
 │   ├── AGENTS.md                 # Primary agent guide (this file)
 │   └── skills/                   # Workspace-specific agent skills
@@ -34,12 +34,12 @@ WallBase/
 ├── app/
 │   └── src/main/
 │       ├── AndroidManifest.xml   # Manifest declarations & permissions
-│       ├── java/com/joshiminh/wallbase/
+│       ├── java/com/stackbase/accent/
 │       │   ├── MainActivity.kt               # Single Activity host
-│       │   ├── WallBaseApplication.kt        # @HiltAndroidApp application class
+│       │   ├── AccentApplication.kt        # @HiltAndroidApp application class
 │       │   ├── di/                           # Hilt modules (NetworkModule, DatabaseModule)
 │       │   ├── data/
-│       │   │   ├── WallBaseDatabase.kt       # Room Database definition
+│       │   │   ├── AccentDatabase.kt       # Room Database definition
 │       │   │   ├── dao/                      # DAOs (WallpaperDao, AlbumDao, SourceDao)
 │       │   │   ├── entity/                   # Room Entities & Relation models
 │       │   │   └── repository/               # Repositories (Wallpaper, Source, Library, Settings)
@@ -71,10 +71,10 @@ WallBase/
 
 ## 3. UI Design System & Theming Rules
 
-WallBase enforces strict visual consistency and a dedicated brand aesthetic.
+Accent enforces strict visual consistency and a dedicated brand aesthetic.
 
 ### Brand Identity & Palette
-- **Fixed Pink Brand Identity**: WallBase uses a fixed pink brand color (`AccentPink = Color(0xFFE91E63)`).
+- **Fixed Pink Brand Identity**: Accent uses a fixed pink brand color (`AccentPink = Color(0xFFE91E63)`).
 - **No Random Colors**: Do not introduce arbitrary hardcoded `Color(...)` values or one-off accent colors.
 - **Material 3 Tokens**: Always use semantic tokens from `MaterialTheme.colorScheme`:
   - `primary`, `onPrimary`, `primaryContainer`, `onPrimaryContainer`

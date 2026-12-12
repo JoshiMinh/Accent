@@ -1,5 +1,5 @@
 {
-  "$schema": "https://wallbase.app/schemas/source-v1.json",
+  "$schema": "https://joshiminh.github.io/Accent/schemas/source-v1.json",
   "id": "wallhaven",
   "name": "Wallhaven",
   "version": "1.1.1",
@@ -7,7 +7,7 @@
   "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=wallhaven.cc",
   "baseUrl": "https://wallhaven.cc",
   "description": "High quality community wallpapers and anime artwork from Wallhaven",
-  "author": "WallBase Community",
+  "author": "Accent Community",
   "isNsfw": false,
   "feeds": [
     {

@@ -11,12 +11,12 @@ plugins {
 }
 
 android {
-    namespace = "com.joshiminh.wallbase"
+    namespace = "com.stackbase.accent"
     compileSdk = 36
     buildFeatures { buildConfig = true }
 
     defaultConfig {
-        applicationId = "com.joshiminh.wallbase"
+        applicationId = "com.stackbase.accent"
         minSdk = 26
         targetSdk = 36
         versionCode = 19
@@ -33,7 +33,7 @@ android {
 
             val storeFilePath = properties.getProperty("KEYSTORE_PATH")
                 ?: System.getenv("KEYSTORE_PATH")
-                ?: "wallbase-release.jks"
+                ?: "accent-release.jks"
             val keystoreFile = rootProject.file(storeFilePath)
 
             val storePass = properties.getProperty("KEYSTORE_PASSWORD")
@@ -182,7 +182,7 @@ val generateExtensionRepo = tasks.register("generateExtensionRepo") {
                     "iconUrl" to iconUrl,
                     "description" to description,
                     "author" to author,
-                    "manifestUrl" to "https://raw.githubusercontent.com/JoshiMinh/WallBase/main/extensions/${file.name}",
+                    "manifestUrl" to "https://raw.githubusercontent.com/JoshiMinh/Accent/main/extensions/${file.name}",
                     "isNsfw" to isNsfw
                 )
             } catch (e: Exception) {
@@ -192,10 +192,10 @@ val generateExtensionRepo = tasks.register("generateExtensionRepo") {
         }
 
         val repoData = mapOf(
-            "name" to "WallBase Official Extensions Repository",
+            "name" to "Accent Official Extensions Repository",
             "author" to "JoshiMinh",
-            "website" to "https://github.com/JoshiMinh/WallBase",
-            "description" to "Official community declarative scraper extensions and source definitions for WallBase.",
+            "website" to "https://github.com/JoshiMinh/Accent",
+            "description" to "Official community declarative scraper extensions and source definitions for Accent.",
             "version" to 1,
             "sources" to sources
         )

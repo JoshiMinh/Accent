@@ -1,5 +1,5 @@
 {
-  "$schema": "https://wallbase.app/schemas/source-v1.json",
+  "$schema": "https://joshiminh.github.io/Accent/schemas/source-v1.json",
   "id": "alphacoders",
   "name": "AlphaCoders",
   "version": "1.4.0",
@@ -7,7 +7,7 @@
   "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=alphacoders.com",
   "baseUrl": "https://alphacoders.com",
   "description": "Ultra HD anime, gaming, sci-fi, movies, and pop-culture wallpapers",
-  "author": "WallBase Community",
+  "author": "Accent Community",
   "isNsfw": false,
   "headers": {
     "Referer": "https://wall.alphacoders.com/",

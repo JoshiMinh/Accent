@@ -1,11 +1,11 @@
 ---
 name: android-performance
-description: Expert guidelines for optimizing Android and Jetpack Compose performance, memory usage, Coil image caching, background WorkManager tasks, and coroutine concurrency in WallBase.
+description: Expert guidelines for optimizing Android and Jetpack Compose performance, memory usage, Coil image caching, background WorkManager tasks, and coroutine concurrency in Accent.
 ---
 
 # Android Performance Optimization Specialist
 
-This skill provides performance rules, profiling workflows, and optimization best practices for WallBase.
+This skill provides performance rules, profiling workflows, and optimization best practices for Accent.
 
 ## 1. Jetpack Compose Performance
 
