@@ -269,7 +269,7 @@ class DatabaseBackupManager @Inject constructor(
                 val name = entry.name
                 when {
                     entry.isDirectory -> {}
-                    name == DATABASE_ENTRY -> {
+                    name == DATABASE_ENTRY || name.equals(LEGACY_DATABASE_ENTRY, ignoreCase = true) -> {
                         val tempDb = File.createTempFile("accent_backup_db_", ".db", context.cacheDir)
                         FileOutputStream(tempDb).use { output -> zip.copyTo(output) }
                         databaseFile = tempDb
@@ -430,6 +430,7 @@ class DatabaseBackupManager @Inject constructor(
             "album_wallpaper_cross_ref"
         )
         private const val DATABASE_ENTRY = "database/accent.db"
+        private const val LEGACY_DATABASE_ENTRY = "database/wallbase.db"
         private const val SETTINGS_ENTRY = "settings.json"
         private const val LOCAL_MEDIA_DIR = "local_wallpapers"
         private const val LOCAL_MANIFEST_ENTRY = "$LOCAL_MEDIA_DIR/manifest.json"

@@ -1,5 +1,22 @@
 # Changelog
 
+## 8.1
+
+### Backup import compatibility
+
+- Restored import support for ZIP backups exported by previous app versions with the legacy database entry.
+- The importer now recognizes both the current and legacy database entries. It restores common database records, settings, and bundled local wallpaper media.
+- The app remains a fresh Android package under `com.stackbase.accent`; use the in-app Backup & Restore flow to bring data across from another package.
+
+### Launcher icon
+
+- Tightened the supplied launcher artwork crop slightly and regenerated regular and round icons at every Android density.
+
+### Release
+
+- Set Android version name to 8.1 and version code to 22.
+- Signed release APKs with the Accent release key configured in GitHub Actions.
+
 ## 8.0
 
 ### Accent identity and installation
