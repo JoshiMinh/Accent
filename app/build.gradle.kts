@@ -19,8 +19,8 @@ android {
         applicationId = "com.stackbase.accent"
         minSdk = 26
         targetSdk = 36
-        versionCode = 19
-        versionName = "7.3"
+        versionCode = 20
+        versionName = "8.0"
     }
 
     signingConfigs {

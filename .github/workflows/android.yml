@@ -86,15 +86,34 @@ jobs:
           app/build/outputs/apk/release/Accent-*.apk
         draft: false
         prerelease: false
-        previous_tag: v7.2
+        previous_tag: v7.3
         body: |
-          ## Highlights & Fixes
+          ## Accent 8.0
 
-          - Fixed some errors and improved overall app stability.
-          - Standardized codebase architecture into 5 core modules (`core`, `data`, `domain`, `scraper`, `ui`).
-          - Refined floating action button placement, multi-wallpaper album stacks, and crop gesture interactions.
-          - Updated source repository handling, dialogs, and navigation polish.
+          Accent 8.0 completes the product identity update and ships the new launcher artwork and website favicon.
 
+          ### Accent identity and installation
+          - Standardized the Android app name, project name, source catalog, and public documentation on Accent.
+          - Changed the Android application ID to `com.stackbase.accent`.
+          - This is a fresh Android package. It installs separately and does not automatically migrate another package's app data; install it as a fresh copy.
+          - Kept the existing GitHub Pages site and moved its canonical links, extension manifests, and schema references to `https://joshiminh.github.io/Accent/`.
+          - Preserved the repository's existing Git history.
+
+          ### New visual identity
+          - Added the new full-color app icon and transparent favicon as maintained source assets in `images/icons/`.
+          - Replaced the former Android launcher graphics at every density. Legacy bitmap launcher resources and superseded logo files were removed.
+          - Use density-specific static launcher bitmaps so Android does not magnify the full-bleed artwork as an adaptive background; the central mark now stays within the launcher mask.
+          - Updated the website favicon, site wordmark, and README logo to use their intended icon variants.
+
+          ### Source catalog and developer references
+          - Updated the official extension catalog and every manifest URL to the Accent repository path.
+          - Published the source-manifest JSON Schema at `https://joshiminh.github.io/Accent/schemas/source-v1.json` and pointed extension manifests and the in-app editor example to it.
+          - Updated site metadata, sitemap, build output names, Android namespace, and Kotlin package paths for Accent.
+
+          ### Release and compatibility notes
+          - Release artifacts are built with the new Accent release signing key.
+          - The application ID change means this APK is installed as a separate app; local data from another package is not imported.
+          - The existing minimum Android version and supported wallpaper providers remain unchanged.
         generate_release_notes: true
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

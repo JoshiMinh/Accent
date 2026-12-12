@@ -60,10 +60,9 @@ Accent/
 │       │   │   └── Pixiv.kt                  # Pixiv scraper
 │       │   └── ui/                           # Reusable UI components & dialogs
 │       └── res/                              # Android Resources (Drawables, Mipmaps, Values)
-├── icon.png                      # App source logo (updated)
-├── images/icons/                 # Archived / legacy app logos
-│   ├── icon_legacy.png           # Original legacy app logo
-│   └── icon_v2.png               # Previous iteration app logo
+├── images/icons/                 # Current app icon and favicon source assets
+│   ├── accent-app-icon.png       # Android app icon artwork
+│   └── accent-favicon.png        # Website favicon and wordmark icon
 └── build.gradle.kts              # Root build configuration
 ```
 
